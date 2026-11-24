@@ -142,6 +142,15 @@
   border-right: 1px solid var(--hairline);
 }
 
+/* 사이드바 열 전체를 삼현육각 그림(#dandelion-wrap, z-index 1) 위로 올려
+   투명한 막처럼 동작 — 탭 클릭이 뒤의 그림으로 새지 않도록 (데스크톱만) */
+@media (min-width: 769px) {
+  .sidebar-nav {
+    position: relative;
+    z-index: 2;
+  }
+}
+
 /* 네비게이션 탭 */
 .notebook-tabs {
   display: flex;
